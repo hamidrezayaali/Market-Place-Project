@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 390" fill="none">
+ <defs>
+  <linearGradient id="base" x1="22" y1="10" x2="401" y2="375" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".48" stop-color="#ebebee"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <linearGradient id="lens" x1="84" y1="42" x2="327" y2="342" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".67"/><stop offset=".42" stop-color="#fff" stop-opacity=".12"/><stop offset=".8" stop-color="#9b9ba3" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity=".88"/></linearGradient>
+  <linearGradient id="rim" x1="112" y1="0" x2="322" y2="380" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".48" stop-color="#fff" stop-opacity=".46"/><stop offset=".7" stop-color="#a5a5ac" stop-opacity=".56"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+ </defs>
+ <rect x="4" y="4" width="432" height="382" rx="72" fill="url(#base)" stroke="#fff" stroke-width="2"/>
+ <g opacity=".64" stroke="#d0d0d5" stroke-width="1.3"><circle cx="220" cy="193" r="149"/><circle cx="220" cy="193" r="115"/><path d="M23 218c112-64 214-62 393-119M43 276c138-26 258-61 357-110"/></g>
+ <ellipse cx="223" cy="309" rx="107" ry="19" fill="#71717b" opacity=".32" filter="url(#blur)"/>
+ <g transform="rotate(-10 220 193)">
+ <rect x="99" y="70" width="242" height="244" rx="70" fill="url(#lens)" stroke="url(#rim)" stroke-width="3"/>
+ <rect x="108" y="79" width="224" height="226" rx="61" stroke="#fff" stroke-opacity=".66"/>
+ <path d="M149 188l15-38a9 9 0 0 1 8-5h96a9 9 0 0 1 8 5l15 38v7a19 19 0 0 1-35 10 20 20 0 0 1-36 0 20 20 0 0 1-36 0 19 19 0 0 1-35-10z" fill="#fff" fill-opacity=".58" stroke="#fff" stroke-width="3"/>
+ <path d="M165 213v35a14 14 0 0 0 14 14h82a14 14 0 0 0 14-14v-35M204 261v-37h32v37M150 188h140M185 150l-8 37m43-37v37m35-37 8 37" stroke="#565660" stroke-opacity=".83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M123 134c13-27 35-39 66-41m84 196c19-3 35-17 42-34" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+ </g>
+ <circle cx="345" cy="106" r="33" fill="url(#lens)" stroke="url(#rim)" stroke-width="2"/><circle cx="92" cy="255" r="25" fill="url(#lens)" stroke="url(#rim)" stroke-width="2"/><circle cx="352" cy="268" r="14" fill="url(#lens)" stroke="url(#rim)" stroke-width="2"/>
+</svg>
